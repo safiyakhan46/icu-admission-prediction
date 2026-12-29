@@ -1,0 +1,16 @@
+# Patient data and thesis files – never commit
+data/
+*.sav
+*.zsav
+*.xlsx
+*.csv
+*.parquet
+*.docx
+*.pdf
+results/
+models/
+
+# Python environments and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
